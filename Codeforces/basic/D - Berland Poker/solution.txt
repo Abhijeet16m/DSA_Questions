@@ -1,0 +1,17 @@
+fun solution(n: Int, m: Int, k: Int): Int{
+    var cardsOnEach = n/k;
+    if(cardsOnEach >= m) return m;
+    var remaining = m-cardsOnEach;
+    var jokerDistribution = (remaining + k - 2)/(k-1);
+    return cardsOnEach - jokerDistribution;
+}
+
+fun main(){
+    var t = readln().toInt();
+    while(t > 0){
+        t--;
+        var (n, m, k) = readln().split(" ").map { it.toInt() };
+        var res = solution(n, m, k);
+        println(res);
+    }
+}
