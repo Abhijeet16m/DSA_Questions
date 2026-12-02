@@ -1,14 +1,14 @@
 {
-  "totalSolved": 273,
+  "totalSolved": 274,
   "currentStreak": 1,
   "maxStreak": 14,
   "lastSyncDate": "2026-12-02",
-  "todayCount": 3,
+  "todayCount": 4,
   "difficultyCounts": {
     "easy": 101,
     "medium": 83,
     "hard": 10,
-    "basic": 79
+    "basic": 80
   },
   "syncedProblems": {
     "LeetCode_Two_Sum": true,
@@ -283,7 +283,8 @@
     "Codeforces_1472C_-_Long_Jumps": true,
     "Codeforces_C_-_Array_Stabilization": true,
     "Codeforces_D_-_Berland_Poker": true,
-    "Codeforces_E_-_Accordion": true
+    "Codeforces_E_-_Accordion": true,
+    "Codeforces_F_-_Polycarps_New_Job": true
   },
   "activityHistory": {
     "2026-09-29": 7,
@@ -324,11 +325,12 @@
     "2026-11-16": 4,
     "2026-11-18": 2,
     "2026-11-23": 2,
-    "2026-12-02": 3
+    "2026-12-02": 4
   },
   "todayProblems": [
     "C - Array Stabilization",
     "D - Berland Poker",
-    "E - Accordion"
+    "E - Accordion",
+    "F - Polycarps New Job"
   ]
 }

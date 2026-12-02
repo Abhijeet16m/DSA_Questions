@@ -1,0 +1,23 @@
+fun main(){
+    var t = readln().trim().toInt();
+    var m = 0;
+    var n = 0;
+    while(t > 0){
+        t--;
+
+        var (a, b, c) = readln().trim().split(" ");
+        var x = b.toInt();
+        var y = c.toInt();
+        if(a == "+"){
+            m = maxOf(m, minOf(x, y));
+            n = maxOf(n, maxOf(x, y));
+        }
+        else{
+            if(m <= minOf(x, y) && n <= maxOf(x, y)){
+                println("YES");
+            }else{
+                println("NO");
+            }
+        }
+    }
+}

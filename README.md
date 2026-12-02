@@ -200,3 +200,4 @@
 | 198 | [C - Array Stabilization](./Codeforces/basic/C%20-%20Array%20Stabilization) | [Codeforces](https://codeforces.com/contest/2286/problem/C) | basic | 02 Dec 2026 | 09:21 am |
 | 199 | [D - Berland Poker](./Codeforces/basic/D%20-%20Berland%20Poker) | [Codeforces](https://codeforces.com/contest/2286/problem/D) | basic | 02 Dec 2026 | 09:43 am |
 | 200 | [E - Accordion](./Codeforces/basic/E%20-%20Accordion) | [Codeforces](https://codeforces.com/contest/2286/problem/E) | basic | 02 Dec 2026 | 10:31 am |
+| 201 | [F - Polycarps New Job](./Codeforces/basic/F%20-%20Polycarps%20New%20Job) | [Codeforces](https://codeforces.com/contest/2286/problem/F) | basic | 02 Dec 2026 | 10:51 am |
