@@ -1,14 +1,14 @@
 {
-  "totalSolved": 272,
+  "totalSolved": 273,
   "currentStreak": 1,
   "maxStreak": 14,
   "lastSyncDate": "2026-12-02",
-  "todayCount": 2,
+  "todayCount": 3,
   "difficultyCounts": {
     "easy": 101,
     "medium": 83,
     "hard": 10,
-    "basic": 78
+    "basic": 79
   },
   "syncedProblems": {
     "LeetCode_Two_Sum": true,
@@ -282,7 +282,8 @@
     "Codeforces_1352C_-_K-th_Not_Divisible_by_n": true,
     "Codeforces_1472C_-_Long_Jumps": true,
     "Codeforces_C_-_Array_Stabilization": true,
-    "Codeforces_D_-_Berland_Poker": true
+    "Codeforces_D_-_Berland_Poker": true,
+    "Codeforces_E_-_Accordion": true
   },
   "activityHistory": {
     "2026-09-29": 7,
@@ -323,10 +324,11 @@
     "2026-11-16": 4,
     "2026-11-18": 2,
     "2026-11-23": 2,
-    "2026-12-02": 2
+    "2026-12-02": 3
   },
   "todayProblems": [
     "C - Array Stabilization",
-    "D - Berland Poker"
+    "D - Berland Poker",
+    "E - Accordion"
   ]
 }

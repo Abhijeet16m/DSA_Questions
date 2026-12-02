@@ -1,0 +1,48 @@
+fun solution(s: String, n: Int): Int {
+    var fb = -1;
+    for(i in 0 until n){
+        if(s[i] == '['){
+            fb = i;
+            break;
+        }
+    }
+    if(fb == -1) return -1;
+    var lb = -1;
+    for(i in 0 until n){
+        if(s[n-i-1] == ']'){
+            lb = n-i-1;
+            break;
+        }
+    }
+    if(lb == -1) return -1;
+    if(lb <= fb) return -1;
+    if(lb - fb < 3) return -1;
+    var fc = -1;
+    for(i in fb+1 until lb){
+        if(s[i] == ':'){
+            fc = i;
+            break;
+        }
+    }
+    if(fc == -1) return -1;
+
+    var lc = -1;
+    for(i in lb-1 downTo fc){
+        if(s[i] == ':'){
+            lc = i;
+            break;
+        } 
+    }
+    if(lc == fc) return -1;
+    var count = 0;
+    for(i in fc+1 until lc){
+        if(s[i] == '|') count++;
+    }
+    return 4+count;
+}
+
+fun main(){
+    var s = readln();
+    var res = solution(s, s.length);
+    println(res);
+}

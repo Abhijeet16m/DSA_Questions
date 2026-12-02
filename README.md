@@ -199,3 +199,4 @@
 | 197 | [1472C - Long Jumps](./Codeforces/basic/1472C%20-%20Long%20Jumps) | [Codeforces](https://codeforces.com/problemset/problem/1472/C) | basic | 23 Nov 2026 | 12:40 pm |
 | 198 | [C - Array Stabilization](./Codeforces/basic/C%20-%20Array%20Stabilization) | [Codeforces](https://codeforces.com/contest/2286/problem/C) | basic | 02 Dec 2026 | 09:21 am |
 | 199 | [D - Berland Poker](./Codeforces/basic/D%20-%20Berland%20Poker) | [Codeforces](https://codeforces.com/contest/2286/problem/D) | basic | 02 Dec 2026 | 09:43 am |
+| 200 | [E - Accordion](./Codeforces/basic/E%20-%20Accordion) | [Codeforces](https://codeforces.com/contest/2286/problem/E) | basic | 02 Dec 2026 | 10:31 am |
