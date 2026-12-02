@@ -1,0 +1,28 @@
+fun main(){
+    val n = readln().trim().toInt()
+    val arr = readln().trim().split(" ").map {it.toInt()}
+    var l1 = Int.MIN_VALUE
+    var l2 = Int.MIN_VALUE
+    var s1 = Int.MAX_VALUE
+    var s2 = Int.MAX_VALUE
+    for(x in arr){
+        if(x > l1){
+            l2 = l1;
+            l1 = x;
+        }
+        else if(x > l2 ){
+            l2 = x;
+        }
+
+        if(x < s1){
+            s2 = s1;
+            s1 =x;
+        }
+        else if(x < s2){
+            s2 = x;
+        }
+    }
+    val a = l1-s2;
+    val b = l2-s1;
+    println(minOf(a, b));
+}

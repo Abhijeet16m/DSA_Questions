@@ -197,3 +197,4 @@
 | 195 | [Array fill](./GeeksForGeeks/Basic/Array%20fill) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/vector-fill/1?page=3&category=Arrays&difficulty=Basic&sortBy=submissions) | Basic | 18 Nov 2026 | 08:16 am |
 | 196 | [1352C - K-th Not Divisible by n](./Codeforces/basic/1352C%20-%20K-th%20Not%20Divisible%20by%20n) | [Codeforces](https://codeforces.com/problemset/problem/1352/C) | basic | 23 Nov 2026 | 12:28 pm |
 | 197 | [1472C - Long Jumps](./Codeforces/basic/1472C%20-%20Long%20Jumps) | [Codeforces](https://codeforces.com/problemset/problem/1472/C) | basic | 23 Nov 2026 | 12:40 pm |
+| 198 | [C - Array Stabilization](./Codeforces/basic/C%20-%20Array%20Stabilization) | [Codeforces](https://codeforces.com/contest/2286/problem/C) | basic | 02 Dec 2026 | 09:21 am |
