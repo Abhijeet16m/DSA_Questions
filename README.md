@@ -202,3 +202,4 @@
 | 200 | [E - Accordion](./Codeforces/basic/E%20-%20Accordion) | [Codeforces](https://codeforces.com/contest/2286/problem/E) | basic | 02 Dec 2026 | 10:31 am |
 | 201 | [F - Polycarps New Job](./Codeforces/basic/F%20-%20Polycarps%20New%20Job) | [Codeforces](https://codeforces.com/contest/2286/problem/F) | basic | 02 Dec 2026 | 10:51 am |
 | 202 | [Contains Duplicate](./LeetCode/Easy/Contains%20Duplicate) | [LeetCode](https://leetcode.com/problems/contains-duplicate/) | Easy | 12 Dec 2026 | 11:10 pm |
+| 203 | [Replace All Digits with Characters](./LeetCode/Easy/Replace%20All%20Digits%20with%20Characters) | [LeetCode](https://leetcode.com/problems/replace-all-digits-with-characters/) | Easy | 14 Dec 2026 | 12:14 am |
