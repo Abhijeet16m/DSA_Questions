@@ -1,11 +1,11 @@
 {
-  "totalSolved": 276,
-  "currentStreak": 1,
+  "totalSolved": 277,
+  "currentStreak": 2,
   "maxStreak": 14,
-  "lastSyncDate": "2026-12-14",
+  "lastSyncDate": "2026-12-15",
   "todayCount": 1,
   "difficultyCounts": {
-    "easy": 103,
+    "easy": 104,
     "medium": 83,
     "hard": 10,
     "basic": 80
@@ -286,7 +286,8 @@
     "Codeforces_E_-_Accordion": true,
     "Codeforces_F_-_Polycarps_New_Job": true,
     "LeetCode_Contains_Duplicate": true,
-    "LeetCode_Replace_All_Digits_with_Characters": true
+    "LeetCode_Replace_All_Digits_with_Characters": true,
+    "LeetCode_Path_Sum": true
   },
   "activityHistory": {
     "2026-09-29": 7,
@@ -329,9 +330,10 @@
     "2026-11-23": 2,
     "2026-12-02": 4,
     "2026-12-12": 1,
-    "2026-12-14": 1
+    "2026-12-14": 1,
+    "2026-12-15": 1
   },
   "todayProblems": [
-    "Replace All Digits with Characters"
+    "Path Sum"
   ]
 }
