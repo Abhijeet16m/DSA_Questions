@@ -1,11 +1,11 @@
 {
-  "totalSolved": 278,
+  "totalSolved": 279,
   "currentStreak": 1,
   "maxStreak": 14,
   "lastSyncDate": "2026-12-19",
-  "todayCount": 1,
+  "todayCount": 2,
   "difficultyCounts": {
-    "easy": 105,
+    "easy": 106,
     "medium": 83,
     "hard": 10,
     "basic": 80
@@ -288,7 +288,8 @@
     "LeetCode_Contains_Duplicate": true,
     "LeetCode_Replace_All_Digits_with_Characters": true,
     "LeetCode_Path_Sum": true,
-    "LeetCode_Longest_Palindrome": true
+    "LeetCode_Longest_Palindrome": true,
+    "LeetCode_Find_Pivot_Index": true
   },
   "activityHistory": {
     "2026-09-29": 7,
@@ -333,9 +334,10 @@
     "2026-12-12": 1,
     "2026-12-14": 1,
     "2026-12-15": 1,
-    "2026-12-19": 1
+    "2026-12-19": 2
   },
   "todayProblems": [
-    "Longest Palindrome"
+    "Longest Palindrome",
+    "Find Pivot Index"
   ]
 }
