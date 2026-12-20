@@ -209,3 +209,4 @@
 | 207 | [Missing Number](./LeetCode/Easy/Missing%20Number) | [LeetCode](https://leetcode.com/problems/missing-number/) | Easy | 19 Dec 2026 | 11:04 pm |
 | 208 | [Check If String Is a Prefix of Array](./LeetCode/Easy/Check%20If%20String%20Is%20a%20Prefix%20of%20Array) | [LeetCode](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/) | Easy | 20 Dec 2026 | 12:13 am |
 | 209 | [Nim Game](./LeetCode/Easy/Nim%20Game) | [LeetCode](https://leetcode.com/problems/nim-game/) | Easy | 20 Dec 2026 | 12:31 am |
+| 210 | [Count Good Arrays](./LeetCode/Medium/Count%20Good%20Arrays) | [LeetCode](https://leetcode.com/problems/count-good-arrays/) | Medium | 20 Dec 2026 | 09:43 am |
