@@ -1,14 +1,14 @@
 {
-  "totalSolved": 284,
+  "totalSolved": 285,
   "currentStreak": 2,
   "maxStreak": 14,
   "lastSyncDate": "2026-12-20",
-  "todayCount": 4,
+  "todayCount": 5,
   "difficultyCounts": {
     "easy": 109,
     "medium": 84,
     "hard": 10,
-    "basic": 81
+    "basic": 82
   },
   "syncedProblems": {
     "LeetCode_Two_Sum": true,
@@ -294,7 +294,8 @@
     "LeetCode_Check_If_String_Is_a_Prefix_of_Array": true,
     "LeetCode_Nim_Game": true,
     "LeetCode_Count_Good_Arrays": true,
-    "GeeksForGeeks_Winner_in_Pairwise_Army_Battles": true
+    "GeeksForGeeks_Winner_in_Pairwise_Army_Battles": true,
+    "GeeksForGeeks_Smallest_Repeating_K_Times": true
   },
   "activityHistory": {
     "2026-09-29": 7,
@@ -340,12 +341,13 @@
     "2026-12-14": 1,
     "2026-12-15": 1,
     "2026-12-19": 3,
-    "2026-12-20": 4
+    "2026-12-20": 5
   },
   "todayProblems": [
     "Check If String Is a Prefix of Array",
     "Nim Game",
     "Count Good Arrays",
-    "Winner in Pairwise Army Battles"
+    "Winner in Pairwise Army Battles",
+    "Smallest Repeating K Times"
   ]
 }

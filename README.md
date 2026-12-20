@@ -211,3 +211,4 @@
 | 209 | [Nim Game](./LeetCode/Easy/Nim%20Game) | [LeetCode](https://leetcode.com/problems/nim-game/) | Easy | 20 Dec 2026 | 12:31 am |
 | 210 | [Count Good Arrays](./LeetCode/Medium/Count%20Good%20Arrays) | [LeetCode](https://leetcode.com/problems/count-good-arrays/) | Medium | 20 Dec 2026 | 09:43 am |
 | 211 | [Winner in Pairwise Army Battles](./GeeksForGeeks/Basic/Winner%20in%20Pairwise%20Army%20Battles) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/countries-at-war2936/1?page=1&category=Arrays&difficulty=Basic&status=unsolved,attempted&sortBy=submissions&source=explore) | Basic | 20 Dec 2026 | 11:50 am |
+| 212 | [Smallest Repeating K Times](./GeeksForGeeks/Basic/Smallest%20Repeating%20K%20Times) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/smallest-number-repeating-k-times3239/1?page=1&category=Arrays&difficulty=Basic&status=unsolved,attempted&sortBy=submissions&source=explore) | Basic | 20 Dec 2026 | 11:53 am |
