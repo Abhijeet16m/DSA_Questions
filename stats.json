@@ -1,11 +1,11 @@
 {
-  "totalSolved": 287,
+  "totalSolved": 288,
   "currentStreak": 1,
   "maxStreak": 14,
   "lastSyncDate": "2026-12-22",
-  "todayCount": 1,
+  "todayCount": 2,
   "difficultyCounts": {
-    "easy": 110,
+    "easy": 111,
     "medium": 84,
     "hard": 10,
     "basic": 83
@@ -297,7 +297,8 @@
     "GeeksForGeeks_Winner_in_Pairwise_Army_Battles": true,
     "GeeksForGeeks_Smallest_Repeating_K_Times": true,
     "GeeksForGeeks_Equalize_Array_Elements": true,
-    "LeetCode_Add_Strings": true
+    "LeetCode_Add_Strings": true,
+    "LeetCode_Number_of_Segments_in_a_String": true
   },
   "activityHistory": {
     "2026-09-29": 7,
@@ -344,9 +345,10 @@
     "2026-12-15": 1,
     "2026-12-19": 3,
     "2026-12-20": 6,
-    "2026-12-22": 1
+    "2026-12-22": 2
   },
   "todayProblems": [
-    "Add Strings"
+    "Add Strings",
+    "Number of Segments in a String"
   ]
 }
