@@ -215,3 +215,4 @@
 | 213 | [Equalize Array Elements](./GeeksForGeeks/Basic/Equalize%20Array%20Elements) | [GeeksForGeeks](https://www.geeksforgeeks.org/problems/chocolate-lengths0332/1?page=1&category=Arrays&difficulty=Basic&status=unsolved,attempted&sortBy=submissions&source=explore) | Basic | 20 Dec 2026 | 12:00 pm |
 | 214 | [Add Strings](./LeetCode/Easy/Add%20Strings) | [LeetCode](https://leetcode.com/problems/add-strings/) | Easy | 22 Dec 2026 | 02:04 am |
 | 215 | [Number of Segments in a String](./LeetCode/Easy/Number%20of%20Segments%20in%20a%20String) | [LeetCode](https://leetcode.com/problems/number-of-segments-in-a-string/) | Easy | 22 Dec 2026 | 02:11 am |
+| 216 | [Find All Numbers Disappeared in an Array](./LeetCode/Easy/Find%20All%20Numbers%20Disappeared%20in%20an%20Array) | [LeetCode](https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array/) | Easy | 22 Dec 2026 | 10:56 am |

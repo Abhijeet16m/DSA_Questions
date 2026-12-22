@@ -1,11 +1,11 @@
 {
-  "totalSolved": 288,
+  "totalSolved": 289,
   "currentStreak": 1,
   "maxStreak": 14,
   "lastSyncDate": "2026-12-22",
-  "todayCount": 2,
+  "todayCount": 3,
   "difficultyCounts": {
-    "easy": 111,
+    "easy": 112,
     "medium": 84,
     "hard": 10,
     "basic": 83
@@ -298,7 +298,8 @@
     "GeeksForGeeks_Smallest_Repeating_K_Times": true,
     "GeeksForGeeks_Equalize_Array_Elements": true,
     "LeetCode_Add_Strings": true,
-    "LeetCode_Number_of_Segments_in_a_String": true
+    "LeetCode_Number_of_Segments_in_a_String": true,
+    "LeetCode_Find_All_Numbers_Disappeared_in_an_Array": true
   },
   "activityHistory": {
     "2026-09-29": 7,
@@ -345,10 +346,11 @@
     "2026-12-15": 1,
     "2026-12-19": 3,
     "2026-12-20": 6,
-    "2026-12-22": 2
+    "2026-12-22": 3
   },
   "todayProblems": [
     "Add Strings",
-    "Number of Segments in a String"
+    "Number of Segments in a String",
+    "Find All Numbers Disappeared in an Array"
   ]
 }
