@@ -217,3 +217,4 @@
 | 215 | [Number of Segments in a String](./LeetCode/Easy/Number%20of%20Segments%20in%20a%20String) | [LeetCode](https://leetcode.com/problems/number-of-segments-in-a-string/) | Easy | 22 Dec 2026 | 02:11 am |
 | 216 | [Find All Numbers Disappeared in an Array](./LeetCode/Easy/Find%20All%20Numbers%20Disappeared%20in%20an%20Array) | [LeetCode](https://leetcode.com/problems/find-all-numbers-disappeared-in-an-array/) | Easy | 22 Dec 2026 | 10:56 am |
 | 217 | [B - Fish Love Bottle](./Codeforces/basic/B%20-%20Fish%20Love%20Bottle) | [Codeforces](https://codeforces.com/contest/2300/problem/B) | basic | 27 Dec 2026 | 12:17 am |
+| 218 | [Min Cost Climbing Stairs](./LeetCode/Easy/Min%20Cost%20Climbing%20Stairs) | [LeetCode](https://leetcode.com/problems/min-cost-climbing-stairs/) | Easy | 27 Dec 2026 | 03:40 am |
