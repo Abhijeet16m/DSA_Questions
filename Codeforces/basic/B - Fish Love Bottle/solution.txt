@@ -1,0 +1,34 @@
+#include<bits/stdc++.h>
+using namespace std;
+
+string solution(long long int m, long long int n, long long int x, long long int y){
+    // first move from fish
+    if(m <= x) return "Cat";
+
+    // first move form cat;
+    if(n+x <= y) return "Fish";
+
+
+    long long int a = (x-y+1);
+    long long int b = (y-x+1);
+    if(a <= 0) return "Fish";
+    if(b <= 0) return "Cat";
+
+    long long int p = (m-x+a-1)/(a);
+    long long int q = (n+x-y+b-1)/(b);
+    if(abs(p) > abs(q)) return "Fish";
+    return "Cat";
+}
+
+
+int main(){
+    int t; cin>>t; 
+    while (t--)
+    {
+        long long int m, n, l1, r1, l2, r2;
+        cin>>m>>n>>l1>>r1>>l2>>r2;
+        cout<<solution(m, n, l1, l2)<<endl;
+    }
+    
+    return 0;
+}
